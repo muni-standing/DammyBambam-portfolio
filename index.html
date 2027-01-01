@@ -1,11 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DammyBambam</title>
-</head>
-<body>
-    
-</body>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="index.html" class="logo">DammyBambam</a>
+
+        <input type="checkbox" id="menu" aria-label="Open menu" />
+
+        <label for="menu" class="menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <ul class="navlinks">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div>
+          <h1>Damilola Odebiyi</h1>
+          <p>Composer and convener of The Golden Chorale.</p>
+          <p><strong>1st place, Robert Avalon competition</strong></p>
+          <a class="button" href="music.html">Listen to his work</a>
+          <p><a href="#about">Meet the composer &darr;</a></p>
+        </div>
+
+        <div class="frame">
+          <div class="photo">Photo in native wear</div>
+        </div>
+      </section>
+
+      <section class="split" id="about">
+        <div class="frame"><div class="photo">Portrait</div></div>
+        <div>
+          <h2>About Dami</h2>
+          <p>[Short bio]</p>
+          <blockquote>[His dream for African Art Music]</blockquote>
+          <h3>Honours &amp; Education</h3>
+          <ul>
+            <li>[Year] Robert Avalon competition, 1st place</li>
+            <li>[Year] Degree</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2027 Damilola Odebiyi</p>
+      <a href="contact.html">Get in touch</a>
+    </footer>
+  </body>
 </html>
