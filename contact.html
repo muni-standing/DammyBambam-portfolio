@@ -24,55 +24,51 @@
     </nav>
   </header>
 
-  <main>
-    <div class="flip-card">
+<main>
+  <input type="checkbox" id="flip" aria-label="Show message form">
+
+  <div class="flip-card">
+    <div class="flip-inner">
 
       <section class="front">
         <h1>Get in touch</h1>
         <p>Have a commission in mind, need a score or want to make music together? I'd love to hear from you.</p>
-        <button type="button" class="button">Send Dami a message</button>
-
+        <label for="flip" class="button">Send Dami a message</label>
         <p>Prefer to chat? Find me here.</p>
         <div class="socials">
-  <a href="https://instagram.com/dammy_bambam" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-  <a href="https://youtube.com/@damilolaodebiyi9741" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-  <a href="https://tiktok.com/@dammy_bambam" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-  <a href="https://www.facebook.com/share/1CzT2jfNCZ/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-  <a href="https://x.com/Bambam_dammy" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
-  <a href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-  <a href="https://www.linkedin.com/in/damilola-odebiyi-a05b7b36a/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-</div>
+          <a href="https://instagram.com/dammy_bambam" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://youtube.com/@damilolaodebiyi9741" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://tiktok.com/@dammy_bambam" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://www.facebook.com/share/1CzT2jfNCZ/" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://x.com/Bambam_dammy" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://www.linkedin.com/in/damilola-odebiyi-a05b7b36a/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
       </section>
 
       <section class="back">
-        <button type="button">&larr; Back</button>
-
+        <label for="flip" class="back-btn">&larr; Back</label>
         <form>
           <label for="name">Name</label>
           <input type="text" id="name" name="name" required>
-
           <label for="email">Email</label>
           <input type="email" id="email" name="email" required>
-
           <label for="reason">How can I help?</label>
           <select id="reason" name="reason" required>
-            <option value="">Choose one</option>
+            <option value="" disabled selected hidden>Choose one</option>
             <option>Commission</option>
             <option>Score request</option>
             <option>Invitation or collaboration</option>
             <option>Other</option>
           </select>
-
           <label for="message">Message</label>
           <textarea id="message" name="message" rows="5" required></textarea>
-
           <button type="submit" class="button">Send <i class="fa-solid fa-paper-plane"></i></button>
         </form>
       </section>
 
     </div>
-  </main>
-
+  </div>
+</main>
   <footer>
     <p>&copy; 2027 Damilola Odebiyi. All rights reserved.</p>
     <p>Site by Moony🌙</p>

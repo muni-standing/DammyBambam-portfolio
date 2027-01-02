@@ -124,3 +124,87 @@ footer a { color: var(--gold); }
 .category h2 { margin: 0; padding: 1rem; border-bottom: 4px solid var(--gold); }
 
 .category:hover { transform: translateY(-6px); }
+
+/* ===== BUTTON ===== */
+.button {
+  display: inline-block;
+  padding: .8rem 1.5rem;
+  font: inherit;
+  background: var(--purple);
+  color: var(--cream);
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+}
+
+
+/* ===== CONTACT PAGE ===== */
+#flip { position: absolute; opacity: 0; pointer-events: none; }
+
+.flip-card {
+  max-width: 560px;
+  margin: 1rem auto;
+  padding: 2.5rem 3rem 2.5rem 1.5rem;
+  color: var(--cream);
+  background: var(--purple) url("../images/print.jpg") right / 24px auto repeat-y;
+  perspective: 1200px;
+}
+
+.flip-inner { display: grid; transform-style: preserve-3d; transition: transform .8s; }
+
+.front, .back { grid-area: 1 / 1; min-width: 0; backface-visibility: hidden; transition: visibility .4s; }
+
+.front { align-self: center; padding: 2rem; color: var(--purple); background: #fffaf0; border-bottom: 5px solid var(--gold); }
+.front h1 { margin-top: 0; }
+.socials { display: flex; flex-wrap: wrap; gap: 1.2rem; font-size: 1.5rem; }
+
+.back { transform: rotateY(180deg); visibility: hidden; }
+
+#flip:checked ~ .flip-card .flip-inner { transform: rotateY(180deg); }
+#flip:checked ~ .flip-card .front { visibility: hidden; }
+#flip:checked ~ .flip-card .back { visibility: visible; }
+#flip:focus-visible ~ .flip-card { outline: 3px solid var(--gold); }
+
+.back-btn { color: var(--gold); cursor: pointer; }
+.back form { display: flex; flex-direction: column; gap: .4rem; margin-top: 1rem; }
+.back input, .back select, .back textarea {
+  width: 100%; padding: .8rem; font: inherit;
+  color: var(--cream); background: var(--purple);
+  border: 1px solid rgba(245,239,223,.4); margin-bottom: .6rem;
+}
+.back .button { background: var(--gold); color: var(--purple); align-self: flex-start; }
+
+/* centre the card: equal space on both sides */
+.flip-card { padding: 2.5rem; }
+
+/* dropdown arrow, moved inwards */
+.back select {
+  appearance: none;
+  padding-right: 3rem;
+  background: var(--purple) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23c9992f' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 1.2rem center;
+}
+
+/* calm gold glow when tapped */
+.back input:focus, .back select:focus, .back textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(201,153,47,.35);
+}
+
+/* metallic gold button */
+.back .button {
+  background: linear-gradient(135deg, #a87a1f 0%, #f6d776 30%, #fff1b8 45%, #d9a93a 65%, #f3d06a 100%);
+  background-size: 200% 100%;
+  color: var(--purple);
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(246,215,118,.35);
+  transition: background-position .6s;
+}
+.back .button:hover { background-position: 100% 0; }
+
+/* big, faint adire behind the card and form */
+.flip-card {
+  background:
+    linear-gradient(rgba(61,31,92,.9), rgba(61,31,92,.9)),
+    url("../images/print.jpg") center / 1400px repeat;
+}
