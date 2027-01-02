@@ -229,3 +229,47 @@ footer a { color: var(--gold); }
 
 .back input, .back select, .back textarea { background-color: var(--purple); }
 .back .button { text-shadow: none; }
+
+/* ===== SONG CARDS ===== */
+.list { text-align: center; }
+
+.cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 2rem; }
+
+.card {
+  position: relative;
+  width: 320px;
+  max-width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(61,31,92,.25);
+  text-align: left;
+}
+
+.card img { width: 100%; height: 100%; object-fit: cover; object-position: 65% center; }
+
+.card-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 5rem 1.5rem 1.5rem;
+  color: var(--cream);
+  background: linear-gradient(transparent, rgba(30,10,50,.85) 40%, #1e0a32);
+}
+
+.card-text h2, .card-text p { margin: 0 0 .5rem; }
+
+.card .button { background: var(--gold); color: var(--purple); padding: .6rem 1.2rem; font-weight: 700; }
+
+/* brighter gold on song cards */
+.card .button {
+  background: linear-gradient(135deg, #e6b84a, #ffe08a);
+  box-shadow: 0 3px 10px rgba(255,224,138,.35);
+}
+
+/* slimmer button on song cards */
+.card .button {
+  padding: .35rem 1.1rem;
+  font-size: .95rem;
+}
