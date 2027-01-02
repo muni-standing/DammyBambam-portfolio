@@ -202,9 +202,30 @@ footer a { color: var(--gold); }
 }
 .back .button:hover { background-position: 100% 0; }
 
-/* big, faint adire behind the card and form */
+/* lilac adire behind the card and form */
 .flip-card {
   background:
-    linear-gradient(rgba(61,31,92,.9), rgba(61,31,92,.9)),
-    url("../images/print.jpg") center / 1400px repeat;
+    linear-gradient(rgba(61,31,92,.82), rgba(61,31,92,.82)),
+    url("../images/print-lilac.jpg") center / 1200px repeat;
 }
+
+/* loud adire */
+.flip-card {
+  background:
+    linear-gradient(rgba(61,31,92,.7), rgba(61,31,92,.7)),
+    url("../images/print-lilac.jpg") center / 1200px repeat;
+}
+
+.back label, .back-btn { text-shadow: 0 1px 4px #1e0a32, 0 0 8px #1e0a32; }
+
+/* glowing labels and back link */
+.back label, .back-btn {
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 0 4px #1e0a32, 0 0 8px #1e0a32, 0 0 14px #d9b3ff;
+}
+
+.back .back-btn { color: #ffe08a; text-shadow: 0 0 4px #1e0a32, 0 0 8px #1e0a32, 0 0 14px #f6d776; }
+
+.back input, .back select, .back textarea { background-color: var(--purple); }
+.back .button { text-shadow: none; }
